@@ -1,0 +1,58 @@
+{
+  "repo": "lj1995/GPT-SoVITS",
+  "revision": "8f8857563c040d542de108a2c18b0425abd6c9c5",
+  "files": {
+    "s1v3.ckpt": {
+      "size": 155284856,
+      "sha256": "87133414860ea14ff6620c483a3db5ed07b44be42e2c3fcdad65523a729a745a"
+    },
+    "v2Pro/s2Gv2Pro.pth": {
+      "size": 162303657,
+      "sha256": "0f8ead815234365edf045c6d86370ed6e4f440e8195be77ff0ea72684ad406a5"
+    },
+    "v2Pro/s2Gv2ProPlus.pth": {
+      "size": 200125741,
+      "sha256": "d42a22bbbf65fb2bbdd45ad6a66841156977db45c7aabe0a6992ff378d9c7d3b"
+    },
+    "chinese-roberta-wwm-ext-large/tokenizer.json": {
+      "size": 268962,
+      "git_blob": "9e77beb20869ea3b7850166fbc8cc7734662a017"
+    },
+    "gsv-v4-pretrained/s2Gv4.pth": {
+      "size": 769025545,
+      "sha256": "906fe22f48c3e037a389df291d4d32a9414e15dbb8f9628643e83aaced109ea4"
+    },
+    "hifigan_config.json": {
+      "size": 845,
+      "git_blob": "bec258edbf47e9c36e03e63aaa4142a7d6a5e1f3"
+    },
+    "hifigan_do_03357000": {
+      "size": 821422096,
+      "sha256": "41cddf71b72adf154fb973afafed6208bfd74920c9394f44c78bf4c73077bea3"
+    },
+    "s2Gv3.pth": {
+      "size": 769035145,
+      "sha256": "f33abb1920076d988e1711d5f41b5c9c6d7f92575b4acf0ad4fae6a4ebf0cf19"
+    },
+    "models--nvidia--bigvgan_v2_24khz_100band_256x/config.json": {
+      "size": 1402,
+      "git_blob": "25aa9799039982166df831f12e449f24c67f2f7e"
+    },
+    "models--nvidia--bigvgan_v2_24khz_100band_256x/bigvgan_generator.pt": {
+      "size": 450088331,
+      "sha256": "6f9c5715550c9d0f11159ceb8935638da5aeb19e27d1e63677632df095e376f5"
+    },
+    "gsv-v5-pretrained/s2Gv5turbo.pth": {
+      "size": 766406144,
+      "sha256": "287b32a06b7d486f5303ec520468b0728fb01aac8b0f5d86fd5455c9a1d3e022"
+    },
+    "gsv-v5-pretrained/s2Gv5dev.pth": {
+      "size": 766385517,
+      "sha256": "16c11fc588a9229a479316a11fc0f518087e79773f5271666a90b39d50460407"
+    },
+    "gsv-v5-pretrained/vocoder.pth": {
+      "size": 57761163,
+      "sha256": "b7543c83222aa2105bb4efb56845086bc5f2eeba61243d723ffa062052b3221f"
+    }
+  }
+}

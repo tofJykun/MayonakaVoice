@@ -1,0 +1,100 @@
+MayonakaVoice   /   Windows x64
+简体中文 · English below
+
+第一次使用
+
+1. 把整个 ZIP 解压到自己能写入的普通文件夹。基础包解压后约占 2.63 GiB。保留 AppRuntime 和 Runtime 两个文件夹，双击 MayonakaVoice.exe。不要只复制 EXE。
+2. 打开“安装与登录”。新电脑点“用 ChatGPT 登录”，在系统浏览器里用自己的账号完成登录。已登录的 Codex 可直接使用。可选已有的 codex.exe 和新会话工作目录。
+3. 点“完整安装与校验”，保留多语言选项并开始安装。普通电脑不需要显卡组件。有兼容 NVIDIA 驱动的电脑可同时勾选加速，下载与校验完成后点“保存并连接”重启。
+4. 选一个会话或新建会话，检查麦克风和扬声器。点一次“开始对话”可持续监听，按 Esc 停止。只说一次时可按住 F8，松开结束。关闭“主动应答”后请先叫设置中的名字，再说请求。
+
+中英朗读与中、英、日、韩、粤语识别开箱可用。完整语言组件约下载 819 MB，可选 NVIDIA 加速另需约 1.79 GB。开始安装前请阅读 NOTICE.md。中断后可再次点击安装。
+
+声音插件
+
+发布包只带开源 Kokoro 中文女声 001 和男声 069。选择音色，在音色库里打开文件夹。将可信的 .voma 复制到该文件夹即可使用，移出或删除对应文件即可卸载。默认位置为 Runtime\SherpaONNX-TTS\Voices。至少保留一个 Kokoro 音色作为通用朗读基础。导入额外音色前请确认有权使用它。删除插件不删除共享引擎。不要运行来历不明的安装程序。
+
+基础女声和男声适合中英混读。若另行导入小雅或超文，中文里的常用软件名会按近似读音朗读，其他英文字母可逐个拼读。请在屏幕上核对精确拼写、缩写和编号。此读法不额外联网。
+
+声音路由与会话
+
+• 如旧版启动时提示 Failed to extract 或 MSVCP140.dll，请检查临时目录所在磁盘的可用空间，校验并重新完整解压新版。新版直接读取 AppRuntime 下的库，不在每次启动时解压。无需单独下载 DLL。
+• 请给安装盘留出工作空间。基础包加载 Kokoro 时会按已装音色临时组装约 51.3 MiB 的风格表，加载完即清理。如果提示空间不足，请释放安装盘空间后再试。已有完整且匹配的 103 个音色和原表时会复用原表。
+• 默认使用系统麦克风和扬声器。Windows 11 或 Windows 内部版本 20348 以上可在“语音设置 → 声音 → 从应用收音”中选正在运行的程序。浏览器的多个标签页可能同时被录入。应用重启后需重选，默认先核对转写再发送。
+• 一句话被分成几条时，先停止收音。在“语音设置 → 声音 → 收音等待时间”拖动滑块或输入 0.2–3 秒，建议先试 1.2 秒。修改数值会关闭“自动”，重新打开可按语句调整。保存后重新开始对话。这个设置同时用于麦克风和应用。等待越久，发出请求越晚。
+• “静音等待上限”默认在最左端“一直等待”，可按 5 秒一格调到 5 分钟。保存后点“收听应用”，再开始播放。声音会重新计时。识别到有效话语后按设置进入核对。按 Esc 停止。按住 F8 收音时，以松手为准。
+• 如果 Chrome 视频加载失败，先按 Esc，查看任务管理器“性能 → 内存”中的“已提交”是否接近上限。保存工作并释放内存，开启“根据内存调整软件功能”后重启晓夜。内存紧张时，等应用转写的过程中可能不预先加载朗读模型，首次出声可能要多等几秒。
+• 需要向会议软件传声时，可从 https://vb-audio.com/Cable/ 单独安装 VB-CABLE。按驱动说明重启并检查系统默认设备。点“发到应用”，使用 CABLE Input 并保存。会议软件的麦克风选 CABLE Output，扬声器选耳机或实体音箱，避免会议声音回传。插拔设备后要核对默认通信设备。监听同一虚拟线的其他程序也能收到声音。选回系统默认设备即可退出。
+• 会话被其他 Codex 客户端占用时会显示为忙碌。先在对方关闭该会话，再刷新列表。MayonakaVoice 切换到其他会话或退出时会释放当前会话。
+• 由参考录音创建的音色标为“近似 / 待验证”。跨语言输出会改变音色和发音。请勿将模拟语音作为真人发言使用。
+
+使用提示
+
+• 开启“先核对转写，再手动发送”后，若两套识别器给出不同文字，可以点“切换转写”比较。已输入的草稿会保留。编辑会清除备选项。按 Enter 发送当前文字。仅呼叫后应答时只显示通过呼叫检查的请求。
+• “语音设置 → 外观”可选晴空、夜酿、橡实、樱梦、灰阶，或点色块选色、输入 RGB 自定义两块背景和文字。默认跟随 Windows 系统，不随包分发字体。自行导入的字体只在本程序内使用。
+• “语音设置 → 对话”默认采用工作模式，保留完整任务。开启日常对话可选择新会话用的模型。已有会话沿用原模型。快速档默认关闭，打开后可能额外消耗 Codex 额度。
+• “语音设置 → 声音 → 根据内存调整软件功能”默认关闭。升级后若旧设置没有这一项，也按关闭处理。晓夜会尝试使用已安装且兼容的 GPU 加速、双路识别和所选音色需要的语音模型，不按内存余量限制加载，可能占用更多内存。无需一次加载整个音色库。
+• 如果同时运行游戏或遇到内存不足，可打开这个开关。晓夜会减少重复占用，保留 GPU 自动选择，优先保持收音和所选音色的预热，先延后闲置语种。即便先核对应用转写，也会尽量保留已预热的音色。保存后在语音线程空闲时更新加载策略。重启后重新选择 GPU 或 CPU。
+• 开启自动调整后，如果本地音色因内存不足无法朗读，这一轮会临时尝试 Windows 已安装的同语种语音，仍用你指定的输出设备。下一轮会重试原音色。缺少匹配的系统语音或内存极低时保留文字。试听、重播和手动静音不受替代语音影响。收音模型等待加载时也可以打字，空闲时会重试。
+• 想把显卡留给游戏时，在同一页打开“为游戏留出显卡”，保存后重启软件。它优先于内存选项。语音仅使用 CPU，额外语言按需加载，复杂音色可能更慢。
+• 在“语音设置 → 呼叫”关闭“主动应答”，选择“呼叫匹配”。“精确”只认首选转写中的名字和自填别名。除“精确”外，默认名“晓夜”也可以叫“小夜”或“Mayonaka”。“标准”结合上下文判断。“同音”是默认档，中文按完整拼音匹配，不限声调。单喊“宵夜”“咲夜”“小叶”也能叫到“晓夜”。“宽松”还会尝试多音字和“小，叶”这样的断开写法，可能增加误触。
+• 在句首或问候后叫名字，后面直接接请求。持续收音时单独叫名字后，默认等 5 秒听下一句话，可调 2–12 秒。其他人接话也可能触发，建议多人场合打开声纹或发送前核对。说“取消”退出等待。按住 F8 时，名字和请求要一次说完，松开结束收音。“口癖”“语气与变声”只影响朗读。
+• 中文词语容易断开时，在“语气与变声”打开“连贯朗读（实验）”。它默认关闭，只在本机调整中文分段，首音可能稍慢。工作与日常模式都能朗读纯文本。
+• 左侧“会话规则”包含“简短口语”“朗读标注”和“符号转读”。先打开目标会话，新会话先发第一条消息。每次开关立即向当前会话发一条消息，开启附本机指南路径，关闭要求停止。请看回复确认读取成功。普通对话不附加规则。朗读标注开启即可使用该会话的断句与重音提示。使用自动语气并关闭口癖可体验完整提示。其他客户端可能显示原始标记。指南在 Docs 下的 BRIEF-REPLIES.md、VOICE-GUIDE.md、SYMBOL-READING.md，设计与限制见 PROSODY.md。
+• 语音识别、声纹与本地朗读在电脑完成。发给 Codex 的文字会交给所选会话处理。额外的云端音色需要手动启用和自行配置。它们会向所选服务发送朗读文字并可能产生费用。
+• 转交他人请使用原始 ZIP。使用后的 data 文件夹、工作目录和会话记录属于个人信息。不要分发你的免登录环境、密钥或个人音色。
+• 如果无法加载，请检查是否完整解压、是否可写、麦克风权限和选定的路径。可在安装页重新校验。语速、识别准确率和响应时间取决于硬件、网络、语言与模型。
+
+English
+
+1. Extract the entire ZIP into a writable folder. The extracted stock package takes about 2.63 GiB. Keep both AppRuntime and Runtime alongside MayonakaVoice.exe. Launch the app and switch to English using the language control.
+2. Open Setup & sign-in. Use your own ChatGPT account in the browser or connect an already signed-in Codex installation. You can select an existing codex.exe and a workspace for new chats.
+3. Choose Install and verify. Select multilingual speech, plus optional NVIDIA acceleration on a compatible system. Read NOTICE.md before installing. Save and connect to restart.
+4. Choose or create a chat. Click Start talking once to listen continuously, then press Esc to stop. For one request, hold F8, speak and release. With proactive replies off, first address the configured name.
+
+Mandarin / English speech and Chinese, English, Japanese, Korean and Cantonese recognition are available offline. Additional languages require about 819 MB of downloads. Optional NVIDIA support needs another 1.79 GB. You can resume an interrupted installation.
+
+The stock voices are Kokoro Chinese F 001 and M 069. Copy a trusted .voma into Runtime\SherpaONNX-TTS\Voices or remove it to uninstall. Keep at least one Kokoro voice as a base reader. Shared engines remain installed. Use only voices for which you have permission.
+
+For mixed English and Chinese, start with the stock voices. If you later add Xiao Ya or Chaowen, the Mandarin reader can pronounce common software names approximately and spell other Latin letters aloud. Check the screen for exact names, acronyms and IDs. These pronunciation rules run offline.
+
+If an older build shows Failed to extract or MSVCP140.dll at startup, check free space on the temporary drive. Verify the new ZIP and extract it in full. The app loads libraries directly from AppRuntime. Do not download individual DLLs.
+
+Leave working space on the installation drive. The stock edition briefly needs about 51.3 MiB to assemble a Kokoro voice table, then removes it. If space runs out, free space on that drive and retry. A complete installation can reuse the original table when all 103 styles match.
+
+The default route uses the system microphone and speakers. On Windows build 20348 or later, choose From app under Audio to capture the selected program and its children. Several browser tabs may be audible. Reselect the program after it restarts. Review is on by default for app transcripts.
+
+If a sentence is split, stop listening and open Voice settings → Audio → End of speech. Drag or type 0.2–3 seconds. Try 1.2 s first. Editing the value turns Auto off. Turn it back on for adaptive timing. Save and restart listening. This applies to both the microphone and app audio. Longer pauses delay sending.
+
+Silence timeout defaults to No limit. Move the slider to the right for 5 seconds to 5 minutes in 5-second steps. Save and click Listen to app before starting playback. Audible output resets the timer. A valid transcript opens for review. Esc stops listening. Hold F8 for manual capture until release.
+
+If Chrome cannot play a video, press Esc and check Committed under Task Manager → Performance → Memory. If close to the limit, save other work, free memory, turn on Adjust speech features to available memory and restart MayonakaVoice. Deferring a reader while waiting for app audio can delay the first spoken reply by several seconds.
+
+For meetings, optionally install VB-CABLE separately from https://vb-audio.com/Cable/ and follow the vendor's restart instructions. Check your default devices. Choose To app and then CABLE Input here. Choose CABLE Output as the meeting microphone. For meeting playback choose headphones or physical speakers to avoid routing participants back into the cable. Check Windows communications defaults again after hardware changes. Other apps listening on that cable can hear the same audio. Select the system devices to return to normal.
+
+If another Codex client holds a chat, close it there and refresh the list here. Switching chats or exiting releases the current chat. Speech profiles created from recorded samples are approximate and unverified. Cross-language voices can vary in timbre and pronunciation.
+
+In Voice settings, open Appearance for five presets or pick two backgrounds and text using RGB or the color wheel. The app uses the Windows UI font. No fonts are bundled. Fonts you import stay local to the app.
+
+Voice settings → Audio → Adjust speech features to available memory is off by default, including for older profiles without this setting. MayonakaVoice tries to use installed, compatible GPU acceleration, both recognizers and the models for your selected voice without memory thresholds. This can use more memory. Only relevant voices and languages are loaded.
+
+Turn it on when running memory-intensive apps. MayonakaVoice shares model data where possible and prioritizes listening and keeping your selected voice warm, even when you review app transcripts. It defers idle languages first. Save to update loading when the speech worker is free. Restart to reselect the GPU or CPU.
+
+If the selected local voice runs out of memory, MayonakaVoice can read that reply with a matching installed Windows voice on your chosen output device. It retries your voice next turn. If memory is critically low or a matching voice is missing, keep reading the text. This fallback respects mute and does not replace previews or replays. You can type while recognition is loading. Deferred loads retry when idle.
+
+To leave the GPU free for games, select Reserve GPU for games under Audio and restart the app. This takes priority over the memory setting. Speech uses the CPU and extra languages load on demand. Some voices may respond more slowly.
+
+Work mode preserves detailed tasks. Casual chat starts playback earlier and lets you choose a model for new chats. For shorter answers, turn on Brief spoken replies under Chat rules. Existing chats keep their model. Fast is off by default and may consume extra Codex quota. Hold F8 for long instructions.
+
+Open Voice settings → Wake and turn off Respond to all speech to require a name. Under Wake matching, Exact accepts only your name or typed aliases in the main transcript. The other three modes also accept the built-in names Mayonaka, 晓夜 and 小夜 when using the default wake name. Balanced checks context. Phonetic (default) accepts matching Mandarin syllables without tones. For 晓夜, the readings 宵夜, 咲夜 and 小叶 work even alone. Relaxed also tries alternative readings and names split by a comma. It can cause more false activations.
+
+Say “Mayonaka, read this for me” at the start or after a greeting. In continuous listening, a name alone opens a 5-second window for the next utterance (adjustable from 2 to 12 seconds). Say “cancel” to dismiss it. Other speakers can be heard during this window. Consider Voice ID or transcript review in shared rooms. With F8, say the name and request in one press. Phrases and Effects only change the spoken version.
+
+With transcript review enabled, click Alternate to compare different readings before editing or sending. Your existing draft stays in the editor. Editing clears the alternate transcription. Press Enter to send what you see. Wake-only mode shows just the accepted request.
+
+If Mandarin words sound split, try Connected speech (experimental) under Effects. This local option starts off and can delay the first sounds. Work and Casual both read plain text.
+In an open chat, use Chat rules to choose Brief spoken replies, Speech cues or Speak symbols. Send your first message before configuring a new chat. Each change sends one message with this chat’s current list. Enabling a rule shares its local guide path. Disabling it asks the chat to stop. Check the reply for confirmation. Ordinary turns add no rules. Speech cues work in that chat with automatic tone and custom phrases off. Other clients may display raw cues. See BRIEF-REPLIES.md, VOICE-GUIDE.md, SYMBOL-READING.md and PROSODY.md in Docs.
+
+Recognition and local speech run on this computer. Codex receives submitted text. Optional cloud voices require explicit configuration and send speech text to the provider, which may charge for use.
+
+Share only the original ZIP. Keep your data folder, workspace, credentials and personal voices private. If needed, check microphone access, the selected folders and installation integrity in Setup & sign-in. Hardware, network, language and model choice affect latency and accuracy.

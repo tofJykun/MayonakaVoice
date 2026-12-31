@@ -1,0 +1,10 @@
+# Keep the release sources identical to the files in the portable distribution.
+* text=auto eol=lf
+dot/setup_ui.py -text
+tools/bertpp-pins.json -text
+tools/test_exe.ps1 -text
+tools/test_startup.ps1 -text
+assets/component-pins.json -text
+Licenses/** -text
+*.png binary
+*.ico binary

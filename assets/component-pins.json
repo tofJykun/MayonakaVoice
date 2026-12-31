@@ -1,0 +1,898 @@
+[
+  {
+    "key": "cantonese",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-cantonese-hf-xiaomaiiwn.tar.bz2",
+    "bytes": 107995442,
+    "sha256": "bf3013cd4be34f531b7e514e708d835584dd60c9ad6eaf467ac1402005c04e46",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "vits-cantonese-hf-xiaomaiiwn/lexicon.txt",
+        "member": "vits-cantonese-hf-xiaomaiiwn/lexicon.txt",
+        "bytes": 295126,
+        "sha256": "4099e3a825ce8d742bc6a58801e728539a1cd819f2a36f337d39c28e52950d53"
+      },
+      {
+        "name": "vits-cantonese-hf-xiaomaiiwn/rule.fst",
+        "member": "vits-cantonese-hf-xiaomaiiwn/rule.fst",
+        "bytes": 64482,
+        "sha256": "743f402181fcfebf76cc2f0546b71fa26476e626fbe4e460fb7b4c3a7a8bd5bd"
+      },
+      {
+        "name": "vits-cantonese-hf-xiaomaiiwn/tokens.txt",
+        "member": "vits-cantonese-hf-xiaomaiiwn/tokens.txt",
+        "bytes": 529,
+        "sha256": "e6c853092480206c9611101c1eb82d930f07d79e1d399bf9ca5b6acfaf443af3"
+      },
+      {
+        "name": "vits-cantonese-hf-xiaomaiiwn/vits-cantonese-hf-xiaomaiiwn.onnx",
+        "member": "vits-cantonese-hf-xiaomaiiwn/vits-cantonese-hf-xiaomaiiwn.onnx",
+        "bytes": 114059955,
+        "sha256": "7d8d4f5550b607999417a99131b034c8cc2b8dca69f9e9fdefeff6655643c139"
+      }
+    ]
+  },
+  {
+    "key": "supertonic",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2",
+    "bytes": 128774318,
+    "sha256": "82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/LICENSE",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/LICENSE",
+        "bytes": 1070,
+        "sha256": "0dfe0d0ba84416fe3879d9a34f4909d8d0137c78d1e95834177b0414ac096fa2"
+      },
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/duration_predictor.int8.onnx",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/duration_predictor.int8.onnx",
+        "bytes": 3700147,
+        "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+      },
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/text_encoder.int8.onnx",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/text_encoder.int8.onnx",
+        "bytes": 36416150,
+        "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+      },
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/tts.json",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/tts.json",
+        "bytes": 8253,
+        "sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09"
+      },
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/unicode_indexer.bin",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/unicode_indexer.bin",
+        "bytes": 262144,
+        "sha256": "8402ca48e5189a8950138580b0fff64db6f072f24ac07cd54ba8b2fbb9883b30"
+      },
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vector_estimator.int8.onnx",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vector_estimator.int8.onnx",
+        "bytes": 78400833,
+        "sha256": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd"
+      },
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vocoder.int8.onnx",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vocoder.int8.onnx",
+        "bytes": 25991073,
+        "sha256": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152"
+      },
+      {
+        "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/voice.bin",
+        "member": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11/voice.bin",
+        "bytes": 517168,
+        "sha256": "67d5209b0ee8ce6c74105ffbe12fe6a7628aea3b4ba2fcb308a4a67938a93ce8"
+      }
+    ]
+  },
+  {
+    "key": "fanchen",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-zh-hf-fanchen-C.tar.bz2",
+    "bytes": 119326431,
+    "sha256": "523aae3e6cf1bef3c05e2b0105d1ee15d53987a3bb559f78ba84fb7c4f990bd6",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "chinese/vits-zh-hf-fanchen-C/date.fst",
+        "member": "vits-zh-hf-fanchen-C/date.fst",
+        "bytes": 59154,
+        "sha256": "eb8aa079ae3cb81d8f4404992f39d61a0cb990947512b5b8d1e54d1f6980e718"
+      },
+      {
+        "name": "chinese/vits-zh-hf-fanchen-C/lexicon.txt",
+        "member": "vits-zh-hf-fanchen-C/lexicon.txt",
+        "bytes": 2457843,
+        "sha256": "9af2824e49e731bf615927c768fdc36bbbe894cac57d8e0088d9c94331b07320"
+      },
+      {
+        "name": "chinese/vits-zh-hf-fanchen-C/new_heteronym.fst",
+        "member": "vits-zh-hf-fanchen-C/new_heteronym.fst",
+        "bytes": 21974,
+        "sha256": "ca14b2127e27baa571664e4bb791e143e7425f56a6bc29db08d74f97e6aa4e29"
+      },
+      {
+        "name": "chinese/vits-zh-hf-fanchen-C/number.fst",
+        "member": "vits-zh-hf-fanchen-C/number.fst",
+        "bytes": 64482,
+        "sha256": "743f402181fcfebf76cc2f0546b71fa26476e626fbe4e460fb7b4c3a7a8bd5bd"
+      },
+      {
+        "name": "chinese/vits-zh-hf-fanchen-C/phone.fst",
+        "member": "vits-zh-hf-fanchen-C/phone.fst",
+        "bytes": 88630,
+        "sha256": "1ac2b6fa56b1442320c4de7db08353bab8963a2b57f365eebcdd3a2d3562f8d7"
+      },
+      {
+        "name": "chinese/vits-zh-hf-fanchen-C/tokens.txt",
+        "member": "vits-zh-hf-fanchen-C/tokens.txt",
+        "bytes": 331,
+        "sha256": "34b035b9aeb070df6188b022f29c00e0e142c7ade9f25611ced65db5e9cc8402"
+      },
+      {
+        "name": "chinese/vits-zh-hf-fanchen-C/vits-zh-hf-fanchen-C.onnx",
+        "member": "vits-zh-hf-fanchen-C/vits-zh-hf-fanchen-C.onnx",
+        "bytes": 121266652,
+        "sha256": "77c4bf60602d7d83f0e320063d15655e3bfc51d25b728d727203cd13e77521ab"
+      }
+    ]
+  },
+  {
+    "key": "melo",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2",
+    "bytes": 167218472,
+    "sha256": "826530766943389dad1512371db97997f51676922039268178105d79b5db8217",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "vits-melo-tts-zh_en/LICENSE",
+        "member": "vits-melo-tts-zh_en/LICENSE",
+        "bytes": 1053,
+        "sha256": "88a50e5a02bbc2a5c2f084dc19da751aa97b1690f5fda76cd8005c8634d1ca70"
+      },
+      {
+        "name": "vits-melo-tts-zh_en/date.fst",
+        "member": "vits-melo-tts-zh_en/date.fst",
+        "bytes": 59154,
+        "sha256": "eb8aa079ae3cb81d8f4404992f39d61a0cb990947512b5b8d1e54d1f6980e718"
+      },
+      {
+        "name": "vits-melo-tts-zh_en/lexicon.txt",
+        "member": "vits-melo-tts-zh_en/lexicon.txt",
+        "bytes": 6837671,
+        "sha256": "7236884b02435ac5d10cf69b4be40a61b45aa676b5300f0e412f185748fee528"
+      },
+      {
+        "name": "vits-melo-tts-zh_en/model.onnx",
+        "member": "vits-melo-tts-zh_en/model.onnx",
+        "bytes": 170429550,
+        "sha256": "bf30582eb1b012250a35b1a4a80e7dfbcf8485e7bb9de0d95efbbeef0e4ad86d"
+      },
+      {
+        "name": "vits-melo-tts-zh_en/new_heteronym.fst",
+        "member": "vits-melo-tts-zh_en/new_heteronym.fst",
+        "bytes": 21974,
+        "sha256": "ca14b2127e27baa571664e4bb791e143e7425f56a6bc29db08d74f97e6aa4e29"
+      },
+      {
+        "name": "vits-melo-tts-zh_en/number.fst",
+        "member": "vits-melo-tts-zh_en/number.fst",
+        "bytes": 64482,
+        "sha256": "743f402181fcfebf76cc2f0546b71fa26476e626fbe4e460fb7b4c3a7a8bd5bd"
+      },
+      {
+        "name": "vits-melo-tts-zh_en/phone.fst",
+        "member": "vits-melo-tts-zh_en/phone.fst",
+        "bytes": 88630,
+        "sha256": "1ac2b6fa56b1442320c4de7db08353bab8963a2b57f365eebcdd3a2d3562f8d7"
+      },
+      {
+        "name": "vits-melo-tts-zh_en/tokens.txt",
+        "member": "vits-melo-tts-zh_en/tokens.txt",
+        "bytes": 655,
+        "sha256": "d18664a7e12bd7ea1022ddaf951e534e136815016c5a809d6b64156bffb4369d"
+      }
+    ]
+  },
+  {
+    "key": "de_DE-thorsten-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-de_DE-thorsten-medium-int8.tar.bz2",
+    "bytes": 20949833,
+    "sha256": "07e240b7b9c1fc9211d5a69512f8cbe11b3286c2ed79c15c076ac6ed427fdf13",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-de_DE-thorsten-medium-int8/MODEL_CARD",
+        "member": "vits-piper-de_DE-thorsten-medium-int8/MODEL_CARD",
+        "bytes": 285,
+        "sha256": "5196b5ab0794e6056263a1f37c18bec407b61ac187529bee29d1c366871e5c9e"
+      },
+      {
+        "name": "piper/vits-piper-de_DE-thorsten-medium-int8/de_DE-thorsten-medium.onnx",
+        "member": "vits-piper-de_DE-thorsten-medium-int8/de_DE-thorsten-medium.onnx",
+        "bytes": 18579705,
+        "sha256": "27de87dd2c2ab15ae281a064d64e1482f917c78c89bb636a0a1dea14b4dc3e09"
+      },
+      {
+        "name": "piper/vits-piper-de_DE-thorsten-medium-int8/de_DE-thorsten-medium.onnx.json",
+        "member": "vits-piper-de_DE-thorsten-medium-int8/de_DE-thorsten-medium.onnx.json",
+        "bytes": 4819,
+        "sha256": "974adee790533adb273a1ac88f49027d2a1b8f0f2cf4905954a4791e79264e85"
+      },
+      {
+        "name": "piper/vits-piper-de_DE-thorsten-medium-int8/tokens.txt",
+        "member": "vits-piper-de_DE-thorsten-medium-int8/tokens.txt",
+        "bytes": 907,
+        "sha256": "2619c1a9de1bcf928162f40c583caf39368cfd6b2340c7bcad51dc634411ec36"
+      }
+    ]
+  },
+  {
+    "key": "es_ES-davefx-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_ES-davefx-medium-int8.tar.bz2",
+    "bytes": 21171632,
+    "sha256": "8bb8ac1cefb727caec9bd9c6c3185c673c8b42c53bd29bb25d5a7715dac37125",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-es_ES-davefx-medium-int8/MODEL_CARD",
+        "member": "vits-piper-es_ES-davefx-medium-int8/MODEL_CARD",
+        "bytes": 275,
+        "sha256": "17523d253d605b262341aac23226b49686c31992af90236bd0abb7d4d154774d"
+      },
+      {
+        "name": "piper/vits-piper-es_ES-davefx-medium-int8/es_ES-davefx-medium.onnx",
+        "member": "vits-piper-es_ES-davefx-medium-int8/es_ES-davefx-medium.onnx",
+        "bytes": 18579718,
+        "sha256": "5bcc8b713aca175a262c793454b46082d457054a1cbdc3d18590e0a7cb5cca5a"
+      },
+      {
+        "name": "piper/vits-piper-es_ES-davefx-medium-int8/es_ES-davefx-medium.onnx.json",
+        "member": "vits-piper-es_ES-davefx-medium-int8/es_ES-davefx-medium.onnx.json",
+        "bytes": 4817,
+        "sha256": "0e0dda87c732f6f38771ff274a6380d9252f327dca77aa2963d5fbdf9ec54842"
+      },
+      {
+        "name": "piper/vits-piper-es_ES-davefx-medium-int8/tokens.txt",
+        "member": "vits-piper-es_ES-davefx-medium-int8/tokens.txt",
+        "bytes": 907,
+        "sha256": "2619c1a9de1bcf928162f40c583caf39368cfd6b2340c7bcad51dc634411ec36"
+      }
+    ]
+  },
+  {
+    "key": "fr_FR-siwis-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fr_FR-siwis-medium-int8.tar.bz2",
+    "bytes": 20914888,
+    "sha256": "3909cff9b3cfd4820c66aa13bf554315c82e34899c161f0b446ece372bc4b5ec",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-fr_FR-siwis-medium-int8/MODEL_CARD",
+        "member": "vits-piper-fr_FR-siwis-medium-int8/MODEL_CARD",
+        "bytes": 284,
+        "sha256": "bd8b8d079d4d3d2c4cc20345889bbcd586d72f021a132f93357a763eb5232cce"
+      },
+      {
+        "name": "piper/vits-piper-fr_FR-siwis-medium-int8/fr_FR-siwis-medium.onnx",
+        "member": "vits-piper-fr_FR-siwis-medium-int8/fr_FR-siwis-medium.onnx",
+        "bytes": 18579718,
+        "sha256": "ac51a90dca3b6e8e601524ba7d5a6f9827449ad2a81802b64bee6d834d3af83b"
+      },
+      {
+        "name": "piper/vits-piper-fr_FR-siwis-medium-int8/fr_FR-siwis-medium.onnx.json",
+        "member": "vits-piper-fr_FR-siwis-medium-int8/fr_FR-siwis-medium.onnx.json",
+        "bytes": 4875,
+        "sha256": "39479916c2db192b5ac9764daddd0c744d83e023ad890c6976c0633ae4df8959"
+      },
+      {
+        "name": "piper/vits-piper-fr_FR-siwis-medium-int8/tokens.txt",
+        "member": "vits-piper-fr_FR-siwis-medium-int8/tokens.txt",
+        "bytes": 921,
+        "sha256": "87c8ef66eae5473ed0cc0366b3964c736ca6c5f676c979522ea31234e47430b9"
+      }
+    ]
+  },
+  {
+    "key": "it_IT-paola-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-it_IT-paola-medium-int8.tar.bz2",
+    "bytes": 21143212,
+    "sha256": "2b975ed305391c056944a4dde67ee754dd824099503a860295bb4c1d724662d8",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-it_IT-paola-medium-int8/MODEL_CARD",
+        "member": "vits-piper-it_IT-paola-medium-int8/MODEL_CARD",
+        "bytes": 303,
+        "sha256": "c53fd0070dc93b438edbce06728eb83759ba030fff0cce523209ee4a0a6363c0"
+      },
+      {
+        "name": "piper/vits-piper-it_IT-paola-medium-int8/it_IT-paola-medium.onnx",
+        "member": "vits-piper-it_IT-paola-medium-int8/it_IT-paola-medium.onnx",
+        "bytes": 18584292,
+        "sha256": "5b600d7ad2db980f77a520c3498bcdfc208c0cb6471558d1639a6eb4e1a01be6"
+      },
+      {
+        "name": "piper/vits-piper-it_IT-paola-medium-int8/it_IT-paola-medium.onnx.json",
+        "member": "vits-piper-it_IT-paola-medium-int8/it_IT-paola-medium.onnx.json",
+        "bytes": 7099,
+        "sha256": "aea19c0a7fce29fbc359b93f10e7902854401e4c95ae2ea328ae516b15d296cf"
+      },
+      {
+        "name": "piper/vits-piper-it_IT-paola-medium-int8/tokens.txt",
+        "member": "vits-piper-it_IT-paola-medium-int8/tokens.txt",
+        "bytes": 921,
+        "sha256": "95064d2a5d6b029c6710f9c83062a4401cbcee9678e419f381ca3b18a690983d"
+      }
+    ]
+  },
+  {
+    "key": "pt_BR-faber-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_BR-faber-medium-int8.tar.bz2",
+    "bytes": 21336772,
+    "sha256": "dbc8b1d7d729fd417ea78a350ed35696c928770ac93513d3f507bd4e88eee3fd",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-pt_BR-faber-medium-int8/MODEL_CARD",
+        "member": "vits-piper-pt_BR-faber-medium-int8/MODEL_CARD",
+        "bytes": 279,
+        "sha256": "01f1a5bcfd0538782726059ae407eae9c2dd1b5b35f7298fd53a68de91afe563"
+      },
+      {
+        "name": "piper/vits-piper-pt_BR-faber-medium-int8/pt_BR-faber-medium.onnx",
+        "member": "vits-piper-pt_BR-faber-medium-int8/pt_BR-faber-medium.onnx",
+        "bytes": 18681781,
+        "sha256": "ee093c2dff254412682496508241ff50ade0cd356288cce1ee1617532fa9fd63"
+      },
+      {
+        "name": "piper/vits-piper-pt_BR-faber-medium-int8/pt_BR-faber-medium.onnx.json",
+        "member": "vits-piper-pt_BR-faber-medium-int8/pt_BR-faber-medium.onnx.json",
+        "bytes": 4855,
+        "sha256": "7e694de195ae3fc36dd732c445eb04fb49b649854893cb5506b978f0d50a1d6f"
+      },
+      {
+        "name": "piper/vits-piper-pt_BR-faber-medium-int8/tokens.txt",
+        "member": "vits-piper-pt_BR-faber-medium-int8/tokens.txt",
+        "bytes": 907,
+        "sha256": "2619c1a9de1bcf928162f40c583caf39368cfd6b2340c7bcad51dc634411ec36"
+      }
+    ]
+  },
+  {
+    "key": "ru_RU-irina-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ru_RU-irina-medium-int8.tar.bz2",
+    "bytes": 21149417,
+    "sha256": "b0000a509f7551a80742eed5c43b8eb03f469cb9f0a42f6feee96ce0da0ebab8",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-ru_RU-irina-medium-int8/MODEL_CARD",
+        "member": "vits-piper-ru_RU-irina-medium-int8/MODEL_CARD",
+        "bytes": 271,
+        "sha256": "f4fc2deb0e8c6219f29202b8dd06c9638c5ffd50ad5c6b2c90cf1aa59d507593"
+      },
+      {
+        "name": "piper/vits-piper-ru_RU-irina-medium-int8/ru_RU-irina-medium.onnx",
+        "member": "vits-piper-ru_RU-irina-medium-int8/ru_RU-irina-medium.onnx",
+        "bytes": 18579710,
+        "sha256": "024e07e0c2d3bacde9ebbb1b0801642662a07fe769b0899471b0a44a62c70bae"
+      },
+      {
+        "name": "piper/vits-piper-ru_RU-irina-medium-int8/ru_RU-irina-medium.onnx.json",
+        "member": "vits-piper-ru_RU-irina-medium-int8/ru_RU-irina-medium.onnx.json",
+        "bytes": 4765,
+        "sha256": "c2ec28bb38e2b59e93b959b3e40348c1afebbd272f30fed5d41205d08e98a9d7"
+      },
+      {
+        "name": "piper/vits-piper-ru_RU-irina-medium-int8/tokens.txt",
+        "member": "vits-piper-ru_RU-irina-medium-int8/tokens.txt",
+        "bytes": 899,
+        "sha256": "da19d3f9a439574f66c072baafced1d1c79f42d8c5981619ea9274a7ab0dbba5"
+      }
+    ]
+  },
+  {
+    "key": "nl_NL-ronnie-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-nl_NL-ronnie-medium-int8.tar.bz2",
+    "bytes": 21158108,
+    "sha256": "eb16022c9c8ee48b75dc833e8a8b04e08730929ea68cde9b67e2dc712f988978",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-nl_NL-ronnie-medium-int8/MODEL_CARD",
+        "member": "vits-piper-nl_NL-ronnie-medium-int8/MODEL_CARD",
+        "bytes": 280,
+        "sha256": "f2c1697b528901ba7e7178500d6d06da6fc93ba43129b2f40d13ff1c197d0884"
+      },
+      {
+        "name": "piper/vits-piper-nl_NL-ronnie-medium-int8/nl_NL-ronnie-medium.onnx",
+        "member": "vits-piper-nl_NL-ronnie-medium-int8/nl_NL-ronnie-medium.onnx",
+        "bytes": 18343850,
+        "sha256": "37176c8ef83be294e6a2d25014373ba6197833dc329e35d219049dac5eebd446"
+      },
+      {
+        "name": "piper/vits-piper-nl_NL-ronnie-medium-int8/nl_NL-ronnie-medium.onnx.json",
+        "member": "vits-piper-nl_NL-ronnie-medium-int8/nl_NL-ronnie-medium.onnx.json",
+        "bytes": 5040,
+        "sha256": "4329a4deb198d119b7f7364173e388afb8efec9eca10e849f9394aa1a92bb7bc"
+      },
+      {
+        "name": "piper/vits-piper-nl_NL-ronnie-medium-int8/tokens.txt",
+        "member": "vits-piper-nl_NL-ronnie-medium-int8/tokens.txt",
+        "bytes": 968,
+        "sha256": "e8a50ae0c75612d18cfcf3f90800dca79f961e3ed97f9574f3535194469187fd"
+      }
+    ]
+  },
+  {
+    "key": "pl_PL-gosia-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pl_PL-gosia-medium-int8.tar.bz2",
+    "bytes": 21109262,
+    "sha256": "72acac4c4b031725c41a61b3af0314a3d30e1ec2cd83ee410ea5f9e6d2d9d4fb",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-pl_PL-gosia-medium-int8/MODEL_CARD",
+        "member": "vits-piper-pl_PL-gosia-medium-int8/MODEL_CARD",
+        "bytes": 275,
+        "sha256": "6b4de033dfff0da758bbe4d438fd87fbd917ab843bdd83f591fa0f32b8eb5780"
+      },
+      {
+        "name": "piper/vits-piper-pl_PL-gosia-medium-int8/pl_PL-gosia-medium.onnx",
+        "member": "vits-piper-pl_PL-gosia-medium-int8/pl_PL-gosia-medium.onnx",
+        "bytes": 18681768,
+        "sha256": "1655002e59aa148cf1039b5fc652301fc0ad94372aee4cdc7954b03fb2a959ff"
+      },
+      {
+        "name": "piper/vits-piper-pl_PL-gosia-medium-int8/pl_PL-gosia-medium.onnx.json",
+        "member": "vits-piper-pl_PL-gosia-medium-int8/pl_PL-gosia-medium.onnx.json",
+        "bytes": 4814,
+        "sha256": "1aefb31a9d53ffe44a8163ff73ec833acb7a6253848f6bb0403d8a66f9c7510d"
+      },
+      {
+        "name": "piper/vits-piper-pl_PL-gosia-medium-int8/tokens.txt",
+        "member": "vits-piper-pl_PL-gosia-medium-int8/tokens.txt",
+        "bytes": 907,
+        "sha256": "2619c1a9de1bcf928162f40c583caf39368cfd6b2340c7bcad51dc634411ec36"
+      }
+    ]
+  },
+  {
+    "key": "tr_TR-fettah-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-tr_TR-fettah-medium-int8.tar.bz2",
+    "bytes": 21186168,
+    "sha256": "4374bfdabb88ada0f3edf9bd46eacf1c5391a8a93bdce364196495891e5bc323",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-tr_TR-fettah-medium-int8/MODEL_CARD",
+        "member": "vits-piper-tr_TR-fettah-medium-int8/MODEL_CARD",
+        "bytes": 276,
+        "sha256": "5a52fff2766de44ca36b9bcd0955ce31014cd9b2f333a58fb675715762722ceb"
+      },
+      {
+        "name": "piper/vits-piper-tr_TR-fettah-medium-int8/tokens.txt",
+        "member": "vits-piper-tr_TR-fettah-medium-int8/tokens.txt",
+        "bytes": 921,
+        "sha256": "87c8ef66eae5473ed0cc0366b3964c736ca6c5f676c979522ea31234e47430b9"
+      },
+      {
+        "name": "piper/vits-piper-tr_TR-fettah-medium-int8/tr_TR-fettah-medium.onnx",
+        "member": "vits-piper-tr_TR-fettah-medium-int8/tr_TR-fettah-medium.onnx",
+        "bytes": 18681748,
+        "sha256": "523e3f89c0faaca7971b61189de83ec779ebe5f50ea797e73e73c7a8ba8b3ade"
+      },
+      {
+        "name": "piper/vits-piper-tr_TR-fettah-medium-int8/tr_TR-fettah-medium.onnx.json",
+        "member": "vits-piper-tr_TR-fettah-medium-int8/tr_TR-fettah-medium.onnx.json",
+        "bytes": 4877,
+        "sha256": "0738ecd770d4102fa967a784ae89f64d846b1b5f104076e410c978fefa70b3e7"
+      }
+    ]
+  },
+  {
+    "key": "hi_IN-priyamvada-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-hi_IN-priyamvada-medium-int8.tar.bz2",
+    "bytes": 21097319,
+    "sha256": "2997c7bbc211e524af83dfdffe7712942f10bd76c079a526af2e09d1f36a92f2",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-hi_IN-priyamvada-medium-int8/MODEL_CARD",
+        "member": "vits-piper-hi_IN-priyamvada-medium-int8/MODEL_CARD",
+        "bytes": 307,
+        "sha256": "8ce0324466010a59127fe8cab16416befcca136abf4b57ebd8ad5a2033c2021e"
+      },
+      {
+        "name": "piper/vits-piper-hi_IN-priyamvada-medium-int8/hi_IN-priyamvada-medium.onnx",
+        "member": "vits-piper-hi_IN-priyamvada-medium-int8/hi_IN-priyamvada-medium.onnx",
+        "bytes": 18575703,
+        "sha256": "93aef1b4aa0cff46afd1eb39c44248e464f8c85c28b9fc463131fbf2da4bf344"
+      },
+      {
+        "name": "piper/vits-piper-hi_IN-priyamvada-medium-int8/hi_IN-priyamvada-medium.onnx.json",
+        "member": "vits-piper-hi_IN-priyamvada-medium-int8/hi_IN-priyamvada-medium.onnx.json",
+        "bytes": 4973,
+        "sha256": "5efc0ccf7529f3528996d46e0fac1f969f681d44a8e55bfa6236ff8841b5d52d"
+      },
+      {
+        "name": "piper/vits-piper-hi_IN-priyamvada-medium-int8/tokens.txt",
+        "member": "vits-piper-hi_IN-priyamvada-medium-int8/tokens.txt",
+        "bytes": 940,
+        "sha256": "ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d"
+      }
+    ]
+  },
+  {
+    "key": "ar_JO-kareem-medium",
+    "category": "languages",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ar_JO-kareem-medium-int8.tar.bz2",
+    "bytes": 20968771,
+    "sha256": "215910431bbe8236b77242b19d869a4eda6073e9cd424bec45b6d4a59a790d82",
+    "extract": "bz2",
+    "files": [
+      {
+        "name": "piper/vits-piper-ar_JO-kareem-medium-int8/MODEL_CARD",
+        "member": "vits-piper-ar_JO-kareem-medium-int8/MODEL_CARD",
+        "bytes": 283,
+        "sha256": "38e1e4f94c4cb9eda041a639096763a8c5681d0be5a5b3e22f990aed6bb4b86e"
+      },
+      {
+        "name": "piper/vits-piper-ar_JO-kareem-medium-int8/ar_JO-kareem-medium.onnx",
+        "member": "vits-piper-ar_JO-kareem-medium-int8/ar_JO-kareem-medium.onnx",
+        "bytes": 18579711,
+        "sha256": "71ff7b08354a3c9a15859fdb9533499bc51df6b431867773a864f8c9c7c3c9a1"
+      },
+      {
+        "name": "piper/vits-piper-ar_JO-kareem-medium-int8/ar_JO-kareem-medium.onnx.json",
+        "member": "vits-piper-ar_JO-kareem-medium-int8/ar_JO-kareem-medium.onnx.json",
+        "bytes": 5024,
+        "sha256": "ea6d9b9d9076dbdb6bf5c98c6a141ef154959d2359709b37855727964e7d6c4d"
+      },
+      {
+        "name": "piper/vits-piper-ar_JO-kareem-medium-int8/tokens.txt",
+        "member": "vits-piper-ar_JO-kareem-medium-int8/tokens.txt",
+        "bytes": 954,
+        "sha256": "620e1aecf1a68fea3ba5850d137b0138fa2037c9b372dad13b95a2a215d0849a"
+      }
+    ]
+  },
+  {
+    "key": "laura-model.onnx",
+    "category": "languages",
+    "url": "https://huggingface.co/hectorandac/laura-tts-small/resolve/11f7c5b4038ef234c32be4829e5f1d595bd763ae/model.onnx",
+    "bytes": 63516050,
+    "sha256": "ec0341f5e3dd330fdee9fea519a3dcf0282dddd8a5882050161519322ea667ce",
+    "extract": "raw",
+    "files": [
+      {
+        "name": "laura/model.onnx",
+        "member": "laura/model.onnx",
+        "bytes": 63516050,
+        "sha256": "ec0341f5e3dd330fdee9fea519a3dcf0282dddd8a5882050161519322ea667ce"
+      }
+    ]
+  },
+  {
+    "key": "laura-config.json",
+    "category": "languages",
+    "url": "https://huggingface.co/hectorandac/laura-tts-small/resolve/11f7c5b4038ef234c32be4829e5f1d595bd763ae/config.json",
+    "bytes": 4506,
+    "sha256": "7e61a42a89556b8de38af7b96fa1832fdc99f79af3a91f35b2b62af4979815c2",
+    "extract": "raw",
+    "files": [
+      {
+        "name": "laura/config.json",
+        "member": "laura/config.json",
+        "bytes": 4506,
+        "sha256": "7e61a42a89556b8de38af7b96fa1832fdc99f79af3a91f35b2b62af4979815c2"
+      }
+    ]
+  },
+  {
+    "key": "sherpa-onnx-cuda",
+    "category": "gpu",
+    "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-wheels/resolve/63545007a15c5416af8f14995267b2db892b2235/cuda/2.0.4/sherpa_onnx-2.0.4+cuda12.cudnn9-cp311-cp311-win_amd64.whl",
+    "bytes": 214654572,
+    "sha256": "228c5ab4e9eb62a2a2aefebecda4d073ce1f5fa6b32aa6c075a2e3d00c47593e",
+    "extract": "wheel",
+    "files": [
+      {
+        "name": "cuda/sherpa_onnx/__init__.py",
+        "member": "sherpa_onnx/__init__.py",
+        "bytes": 3280,
+        "sha256": "1951c5748bb36bed14da7c82709a2ff47e80786824f970f501991d4a4f7f03d5"
+      },
+      {
+        "name": "cuda/sherpa_onnx/cli.py",
+        "member": "sherpa_onnx/cli.py",
+        "bytes": 3822,
+        "sha256": "20f6334fb83217f0c6771206600dcfbe38855d36e8d58266db24e355fd6354a0"
+      },
+      {
+        "name": "cuda/sherpa_onnx/display.py",
+        "member": "sherpa_onnx/display.py",
+        "bytes": 2018,
+        "sha256": "be8bd6bf4bc06f16350f5df172215dfb172881ea7ba6b15f7e8d4283b1a71495"
+      },
+      {
+        "name": "cuda/sherpa_onnx/keyword_spotter.py",
+        "member": "sherpa_onnx/keyword_spotter.py",
+        "bytes": 9808,
+        "sha256": "beb8a97776d236472ec8e002fc17b56c400346a35cf6ab0df003b4e936634dab"
+      },
+      {
+        "name": "cuda/sherpa_onnx/lib/_sherpa_onnx.cp311-win_amd64.pyd",
+        "member": "sherpa_onnx/lib/_sherpa_onnx.cp311-win_amd64.pyd",
+        "bytes": 7147008,
+        "sha256": "ae3855d0973f6c9882bfe07522bf51337be970015da8bbd8f69775bc03a22f37"
+      },
+      {
+        "name": "cuda/sherpa_onnx/lib/onnxruntime.dll",
+        "member": "sherpa_onnx/lib/onnxruntime.dll",
+        "bytes": 14430752,
+        "sha256": "3b46571d12a9567791a42a2b2967a79c4e2e957aacdba09a2ddb4fb391707baa"
+      },
+      {
+        "name": "cuda/sherpa_onnx/lib/onnxruntime_providers_cuda.dll",
+        "member": "sherpa_onnx/lib/onnxruntime_providers_cuda.dll",
+        "bytes": 275606552,
+        "sha256": "ce1c698cae708fd4ed9ab36eddf256213df40779d0806d20f32132c5d422da72"
+      },
+      {
+        "name": "cuda/sherpa_onnx/lib/onnxruntime_providers_shared.dll",
+        "member": "sherpa_onnx/lib/onnxruntime_providers_shared.dll",
+        "bytes": 22040,
+        "sha256": "1bcbad19d14bc8395c1422c752e9e4cdd79e316e2582cdcd767bb8f500cdae99"
+      },
+      {
+        "name": "cuda/sherpa_onnx/lib/onnxruntime_providers_tensorrt.dll",
+        "member": "sherpa_onnx/lib/onnxruntime_providers_tensorrt.dll",
+        "bytes": 833048,
+        "sha256": "f22e863b26a69d30004ebb2157a06d9581fa593c74463b2991ba720a3be33608"
+      },
+      {
+        "name": "cuda/sherpa_onnx/lib/sherpa-onnx-c-api.dll",
+        "member": "sherpa_onnx/lib/sherpa-onnx-c-api.dll",
+        "bytes": 5912576,
+        "sha256": "2ae8e69a9eb0f2eecf20f1f02d9f1e39b608eee12e07f49cb134a9346fb954c9"
+      },
+      {
+        "name": "cuda/sherpa_onnx/lib/sherpa-onnx-cxx-api.dll",
+        "member": "sherpa_onnx/lib/sherpa-onnx-cxx-api.dll",
+        "bytes": 849408,
+        "sha256": "6027dd0a4341b3e2796a54054b82c693af8b5eb1cab34e927951331c524ef548"
+      },
+      {
+        "name": "cuda/sherpa_onnx/offline_recognizer.py",
+        "member": "sherpa_onnx/offline_recognizer.py",
+        "bytes": 75655,
+        "sha256": "ebb89bde0495e2e62a545d20d5406df320857fd46c40c883f8616abf852a6b90"
+      },
+      {
+        "name": "cuda/sherpa_onnx/online_recognizer.py",
+        "member": "sherpa_onnx/online_recognizer.py",
+        "bytes": 49106,
+        "sha256": "5cb282542defee8747d9346fbc0bcf6f4f6daac90b741fdf386295822d115352"
+      },
+      {
+        "name": "cuda/sherpa_onnx/utils.py",
+        "member": "sherpa_onnx/utils.py",
+        "bytes": 6783,
+        "sha256": "251309d8b41fe8d2baa1dbf4ac6edf4fc6ac1fa65a9e3ab7638c41bf0951eae0"
+      }
+    ]
+  },
+  {
+    "key": "cuda_runtime",
+    "category": "gpu",
+    "extract": "wheel",
+    "files": [
+      {
+        "name": "cuda/nvidia/cuda_runtime/bin/cudart64_12.dll",
+        "member": "nvidia/cuda_runtime/bin/cudart64_12.dll",
+        "bytes": 583680,
+        "sha256": "760c38928bbe5759f7b31ed6692599eb7ec83cedd5702e84c2b72028a89837e1"
+      },
+      {
+        "name": "cuda/nvidia/cuda_runtime/nvidia_cuda_runtime_cu12-12.9.79.dist-info/licenses/License.txt",
+        "member": "nvidia_cuda_runtime_cu12-12.9.79.dist-info/licenses/License.txt",
+        "bytes": 59262,
+        "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+      }
+    ],
+    "url": "https://files.pythonhosted.org/packages/59/df/e7c3a360be4f7b93cee39271b792669baeb3846c58a4df6dfcf187a7ffab/nvidia_cuda_runtime_cu12-12.9.79-py3-none-win_amd64.whl",
+    "bytes": 3591604,
+    "sha256": "8e018af8fa02363876860388bd10ccb89eb9ab8fb0aa749aaf58430a9f7c4891"
+  },
+  {
+    "key": "cublas",
+    "category": "gpu",
+    "extract": "wheel",
+    "files": [
+      {
+        "name": "cuda/nvidia/cublas/bin/cublas64_12.dll",
+        "member": "nvidia/cublas/bin/cublas64_12.dll",
+        "bytes": 102518272,
+        "sha256": "52ce5ba0ec5327d39be6021f0f9362d2ed4d64d7206f9b5afc06398d827b8e82"
+      },
+      {
+        "name": "cuda/nvidia/cublas/bin/cublasLt64_12.dll",
+        "member": "nvidia/cublas/bin/cublasLt64_12.dll",
+        "bytes": 668673536,
+        "sha256": "71705a7cf0923f4ab034d0d2620bbfc989ff669ac3d79f868b7a7c597ca559c5"
+      },
+      {
+        "name": "cuda/nvidia/cublas/bin/nvblas64_12.dll",
+        "member": "nvidia/cublas/bin/nvblas64_12.dll",
+        "bytes": 334848,
+        "sha256": "f54ac264becdb8ac866cbc0cce74f1dfe0e0c1f6e60a0629f222490d210302cd"
+      },
+      {
+        "name": "cuda/nvidia/cublas/nvidia_cublas_cu12-12.9.2.10.dist-info/licenses/License.txt",
+        "member": "nvidia_cublas_cu12-12.9.2.10.dist-info/licenses/License.txt",
+        "bytes": 59262,
+        "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+      }
+    ],
+    "url": "https://files.pythonhosted.org/packages/20/e2/fc9a0e985249d873150276d5afb02e39a66817fedbf1a385724393e505ed/nvidia_cublas_cu12-12.9.2.10-py3-none-win_amd64.whl",
+    "bytes": 553162896,
+    "sha256": "623f43027d40d44ceadf0043f002bd25cf353e8f13ce90b9a87057019f560661"
+  },
+  {
+    "key": "cufft",
+    "category": "gpu",
+    "extract": "wheel",
+    "files": [
+      {
+        "name": "cuda/nvidia/cufft/bin/cufft64_11.dll",
+        "member": "nvidia/cufft/bin/cufft64_11.dll",
+        "bytes": 287136768,
+        "sha256": "5b90655ca9cdf5d91cbdf2c72b995ec937eed0aef2d6954370c711b45c929b35"
+      },
+      {
+        "name": "cuda/nvidia/cufft/bin/cufftw64_11.dll",
+        "member": "nvidia/cufft/bin/cufftw64_11.dll",
+        "bytes": 163328,
+        "sha256": "1c72f91689ee00f20bf606574fbc24ebd9115a3146ad359de2a2917b8de39ec6"
+      },
+      {
+        "name": "cuda/nvidia/cufft/nvidia_cufft_cu12-11.4.1.4.dist-info/licenses/License.txt",
+        "member": "nvidia_cufft_cu12-11.4.1.4.dist-info/licenses/License.txt",
+        "bytes": 59262,
+        "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+      }
+    ],
+    "url": "https://files.pythonhosted.org/packages/20/ee/29955203338515b940bd4f60ffdbc073428f25ef9bfbce44c9a066aedc5c/nvidia_cufft_cu12-11.4.1.4-py3-none-win_amd64.whl",
+    "bytes": 200067309,
+    "sha256": "8e5bfaac795e93f80611f807d42844e8e27e340e0cde270dcb6c65386d795b80"
+  },
+  {
+    "key": "cuda_nvrtc",
+    "category": "gpu",
+    "extract": "wheel",
+    "files": [
+      {
+        "name": "cuda/nvidia/cuda_nvrtc/bin/nvrtc-builtins64_129.dll",
+        "member": "nvidia/cuda_nvrtc/bin/nvrtc-builtins64_129.dll",
+        "bytes": 7217664,
+        "sha256": "c405226b0b394ed8bdc593bb1419b94a989f93248ed2873e8f2e0e27c1688ca1"
+      },
+      {
+        "name": "cuda/nvidia/cuda_nvrtc/bin/nvrtc64_120_0.alt.dll",
+        "member": "nvidia/cuda_nvrtc/bin/nvrtc64_120_0.alt.dll",
+        "bytes": 89899520,
+        "sha256": "ac56a4d3b5a99f294523abec28b8f648b96324a9277622a450ec20ddb9e2c47d"
+      },
+      {
+        "name": "cuda/nvidia/cuda_nvrtc/bin/nvrtc64_120_0.dll",
+        "member": "nvidia/cuda_nvrtc/bin/nvrtc64_120_0.dll",
+        "bytes": 89832960,
+        "sha256": "0cc63349fedffeec1660b30955e8028b6e4e4c26cf1e41c56dc4569fd5eca82c"
+      },
+      {
+        "name": "cuda/nvidia/cuda_nvrtc/nvidia_cuda_nvrtc_cu12-12.9.86.dist-info/licenses/License.txt",
+        "member": "nvidia_cuda_nvrtc_cu12-12.9.86.dist-info/licenses/License.txt",
+        "bytes": 59262,
+        "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+      }
+    ],
+    "url": "https://files.pythonhosted.org/packages/52/de/823919be3b9d0ccbf1f784035423c5f18f4267fb0123558d58b813c6ec86/nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-win_amd64.whl",
+    "bytes": 76408187,
+    "sha256": "72972ebdcf504d69462d3bcd67e7b81edd25d0fb85a2c46d3ea3517666636349"
+  },
+  {
+    "key": "cudnn",
+    "category": "gpu",
+    "extract": "wheel",
+    "files": [
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn64_9.dll",
+        "bytes": 270448,
+        "sha256": "4090a7bf7dd470e75c5544bf9b6d47dacec3fadd72c794d2ee7c861f27a62ae9"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_adv64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_adv64_9.dll",
+        "bytes": 270983792,
+        "sha256": "d2f0bef8df327f704705a208345c03d8b102105959a50b4df58a6db84b365074"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_cnn64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_cnn64_9.dll",
+        "bytes": 2997872,
+        "sha256": "9390f2b7e3734d56a7cef03e932a4e25b63e3d732892c7ee883ff03d378519b0"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_engines_precompiled64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_engines_precompiled64_9.dll",
+        "bytes": 551987312,
+        "sha256": "2d609bedad06e4e4d0c5bc027df0d49b1fe77622ed7cc95ac8cd6e465ca3a678"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_engines_runtime_compiled64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_engines_runtime_compiled64_9.dll",
+        "bytes": 39170672,
+        "sha256": "3d511956312c31d2f7a0b13fcf11bb1615762869e38b012e22b09672b6f29460"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_engines_tensor_ir64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_engines_tensor_ir64_9.dll",
+        "bytes": 156272,
+        "sha256": "c11dcec9bdadb07a06fd39a3e93e8fef9b5e5a4e603b86bc4c1bd3a7894b79b8"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_ext64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_ext64_9.dll",
+        "bytes": 130160,
+        "sha256": "1aa7091c797608f6abaa60a52c1259fd1c7973347d67b57ffbd941efe840070a"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_graph64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_graph64_9.dll",
+        "bytes": 99898480,
+        "sha256": "328602d960f9dd7a2a7aa6ec301e1459dc5d05e9ee31ea13ecbd0d54c73fd2b1"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_heuristic64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_heuristic64_9.dll",
+        "bytes": 73166960,
+        "sha256": "434b2095f4cd09c87319a0ea00ea2f789519be5073de5efd8e5983eaeee4455b"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/bin/cudnn_ops64_9.dll",
+        "member": "nvidia/cudnn/bin/cudnn_ops64_9.dll",
+        "bytes": 105686640,
+        "sha256": "f8fea705eb2e766754475de0cfbc2a86127a31a4a53830d805fea46bd1f833ab"
+      },
+      {
+        "name": "cuda/nvidia/cudnn/nvidia_cudnn_cu12-9.26.0.51.dist-info/licenses/License.txt",
+        "member": "nvidia_cudnn_cu12-9.26.0.51.dist-info/licenses/License.txt",
+        "bytes": 18174,
+        "sha256": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2"
+      }
+    ],
+    "url": "https://files.pythonhosted.org/packages/c5/ee/baebebf270df5a57830e40879b4016de47ca43961095cf18b7749452150f/nvidia_cudnn_cu12-9.26.0.51-py3-none-win_amd64.whl",
+    "bytes": 746465599,
+    "sha256": "010abb90f513fc6e2b6e9278d56f594b87922fff80737434ab415da609db8311"
+  }
+]

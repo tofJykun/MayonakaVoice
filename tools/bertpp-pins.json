@@ -1,0 +1,111 @@
+{
+  "repo": "KdaiP/BertVITS2pp",
+  "revision": "f39efda665ac435dae77c0711df3111d72a4ce7b",
+  "source": {
+    "LICENSE": "1d590132b596ede5869120f6a606ec1c3f264adb",
+    "models/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "models/duration_predictor.py": "9f0cd99f1189a3fab399323059f71a61812d6cb7",
+    "models/flow.py": "941023abd80eb0af79cfa3f59f0a015aa16b0d89",
+    "models/generator.py": "ecac497da8a5b48f549f5a33a83cd36673e94779",
+    "models/modules/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "models/modules/masking.py": "428146ae10454b5383d58eee5160dfec50a1fe72",
+    "models/modules/stable_audio.py": "cc006e91d69e5b34728af6c061404a31c2465833",
+    "models/modules/transformer.py": "172558ab5a0bb1c5bf94db3ac717d5ef31856382",
+    "models/text_encoder.py": "5786de089da17de520a99d84b4f50b20e0ff4aa9",
+    "tokenizer/gpt_sovits_tokenizer/resources/en/engdict_cache.json": "42fd1de4e18e4c99bc68ea9a9844d7a6e35edc7a",
+    "tokenizer/gpt_sovits_tokenizer/resources/zh/opencpop-strict.txt": "1bede89a429e34b1a58781ee570fc313b80c0aee",
+    "tokenizer/gpt_sovits_tokenizer/text/symbols.py": "c6a53cfc069e95ac23f93f9989a9582b861a5ce2"
+  },
+  "bert": {
+    "repo": "KdaiP/ModernBERT-CJE-large",
+    "revision": "c4056a7e7f4106047a9ff5873ff487df18a6cd47",
+    "files": {
+      "README.md": {
+        "size": 1743,
+        "git_blob": "97b2a3395f97d4de7a130e77d0bf3e49d41591d8"
+      },
+      "config.json": {
+        "size": 1678,
+        "git_blob": "1226a19da4583ca2e671eee75cbe7810a0ce2f08"
+      },
+      "model.safetensors": {
+        "size": 1011443712,
+        "sha256": "fc53eeb22ec6a24991ce2bf90b59261b86a75787d32535a245e63b5a3af77755"
+      },
+      "tokenizer.json": {
+        "size": 1259347,
+        "git_blob": "91e872b55ddac1fd08e479ce9b15d34b04a97ac9"
+      },
+      "tokenizer_config.json": {
+        "size": 379,
+        "git_blob": "214409653ae531afca27ad34776b1a6a9a961562"
+      }
+    }
+  },
+  "finetuned": {
+    "repo": "KdaiP/BertVITS2pp_finetuned",
+    "revision": "b994768316882a8df303977904dd09a88f67292c",
+    "files": {
+      "LICENSE": {
+        "size": 20850,
+        "git_blob": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d"
+      },
+      "LJSpeech.pt": {
+        "size": 327441229,
+        "sha256": "31421eb32213962cd2ae6fe7e3575c837c9781abfabee831679e06e5120d5816"
+      },
+      "LibriTTS.pt": {
+        "size": 332256013,
+        "sha256": "cbe30c367319aabd6221123bdd0ef9eef8ba83ac6578c8fa4fb78e59ed236cfb"
+      },
+      "README.md": {
+        "size": 3534,
+        "git_blob": "1b1602838702152755ea1566264afafee2f7ace2"
+      },
+      "aishell3.pt": {
+        "size": 327802125,
+        "sha256": "c9e45e33368c7211d976c3c5b429f13d5064d26b50de1aef974f92e7b0c2b1a4"
+      },
+      "hifitts_v1.pt": {
+        "size": 327459917,
+        "sha256": "350f23c5b1da5fad9f046d52d3731fe5457570a2d07e6cd79608ce0bae65453f"
+      },
+      "vctk.pt": {
+        "size": 327665741,
+        "sha256": "3ea41687d6c3a27d71f56d4c6f02eb57bcb4e94c28b97e254008e4f09e2d4d3b"
+      },
+      "七海Nana7mi.pt": {
+        "size": 327441229,
+        "sha256": "8ba5d7d544b60ac07316f83dfd67c1181cefe968fe7c3f34c7f813b2412b8b60"
+      },
+      "东雪莲.pt": {
+        "size": 327441229,
+        "sha256": "44553de8dd646c91278e96643f9fa653d4432af974b2e9249122116335b9848e"
+      },
+      "孙笑川.pt": {
+        "size": 327441229,
+        "sha256": "2254cb49f98334adc242db6feaec8a7dab72179b80f4306453d3cd0d375bf775"
+      },
+      "明前奶绿.pt": {
+        "size": 327441229,
+        "sha256": "580ccb56b91853ce305eabdfca595cfba4e35f97a0676f9bd6d9ac0bd8120c2a"
+      },
+      "曼波.pt": {
+        "size": 327441229,
+        "sha256": "d589ae1caa3283bf7afa1fed9dea51f949767f5b0b2d7de2b443dd7990ce07b2"
+      },
+      "永雏塔菲.pt": {
+        "size": 327441229,
+        "sha256": "cb8a252a1e55de733aeab886c7baa17138bb20b0a23590d92957b91291b54ed2"
+      },
+      "科比.pt": {
+        "size": 327441229,
+        "sha256": "12ffdac6c3ffffb62eb5bb43c55f4fe83d6a7355c4cf23e48b685c334f8bad54"
+      },
+      "阿梓.pt": {
+        "size": 327441229,
+        "sha256": "4381b4173d06743bb81f6c6d47e2a46c11e0d8f8b5bfe24aec30bf38895f1917"
+      }
+    }
+  }
+}

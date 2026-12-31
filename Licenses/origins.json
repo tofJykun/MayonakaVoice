@@ -1,0 +1,62 @@
+{
+  "Codex-LICENSE": {
+    "url": "https://raw.githubusercontent.com/openai/codex/rust-v0.180.0/LICENSE",
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+  },
+  "Codex-NOTICE": {
+    "url": "https://raw.githubusercontent.com/openai/codex/rust-v0.180.0/NOTICE",
+    "sha256": "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915"
+  },
+  "3D-Speaker": {
+    "url": "https://raw.githubusercontent.com/modelscope/3D-Speaker/main/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "X-ASR": {
+    "url": "https://raw.githubusercontent.com/Gilgamesh-J/X-ASR/main/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "SileroVAD": {
+    "url": "https://raw.githubusercontent.com/snakers4/silero-vad/master/LICENSE",
+    "sha256": "2e63e9a38b6e8fc0c7bc37ce174caca1862870856c6daf5697cfb785e925520b"
+  },
+  "OpenVoice": {
+    "url": "https://raw.githubusercontent.com/myshell-ai/OpenVoice/main/LICENSE",
+    "sha256": "bb3541f421e6273d3a3e3dd5bdba2bd3b79a3c2eadca65cde9c62c2467903ac0"
+  },
+  "ContentVec": {
+    "url": "https://raw.githubusercontent.com/auspicious3000/contentvec/main/LICENSE",
+    "sha256": "feb87a2e0c305de3464cc44077da5393c52d8ca6362d37427157d04ec6f4510d"
+  },
+  "HuBERT-Soft": {
+    "url": "https://raw.githubusercontent.com/bshall/hubert/main/LICENSE",
+    "sha256": "91c970faf480019cdcdf5679f9f8e299fe260c483805c2e722eb686334164f8d"
+  },
+  "FunASR-MODEL": {
+    "url": "https://raw.githubusercontent.com/modelscope/FunASR/main/MODEL_LICENSE",
+    "sha256": "31cd43b90a6deee4effd002a4f76f5d591e5b3903992472858b97836acc9d1e5"
+  },
+  "SenseVoice": {
+    "url": "https://raw.githubusercontent.com/FunAudioLLM/SenseVoice/main/LICENSE",
+    "sha256": "4bc3bffe14ebe38cc67309991e04f92866835eac1c5e2e1abd37163f67c6de5f"
+  },
+  "sherpa-onnx": {
+    "url": "https://raw.githubusercontent.com/k2-fsa/sherpa-onnx/master/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "ONNXRuntime": {
+    "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/main/LICENSE",
+    "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+  },
+  "ONNXRuntime-Notices": {
+    "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/main/ThirdPartyNotices.txt",
+    "sha256": "d8696258afcf9df7827a5e01d6b6d55ee9b461b4e82020f5f48242deb9cc2270"
+  },
+  "Python": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.11.3/LICENSE",
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+  },
+  "Parselmouth": {
+    "url": "https://raw.githubusercontent.com/YannickJadoul/Parselmouth/master/LICENSE",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  }
+}
