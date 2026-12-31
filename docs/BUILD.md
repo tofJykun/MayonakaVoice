@@ -1,6 +1,8 @@
 # MayonakaVoice 的构建与诊断
 
-适用 Windows x64。日常使用双击 MayonakaVoice.exe。迁移时复制完整的原始 ZIP，按 [安装说明](PORTABLE.txt) 操作。用户无需安装 Python、Node.js 或编译器。
+适用 Windows x64。日常使用双击 MayonakaVoice.exe。换电脑时按[安装图解](INSTALL.zh-CN.md)下载安装器，也可以将安装器和全部分卷一起带到新电脑离线安装。用户无需安装 Python、Node.js 或编译器。
+
+维护者可查看 [GitHub 分卷与安装器构建说明](../distribution/README.md)。主程序的构建、完整 ZIP 的生成和用于发布的分卷是三个独立步骤。
 
 ## 文件布局
 

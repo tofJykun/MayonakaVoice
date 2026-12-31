@@ -2,16 +2,37 @@
 
 [简体中文](INSTALL.zh-CN.md) · [Project home](../README.md) · [Windows releases](https://github.com/tofJykun/MayonakaVoice/releases)
 
-**First time here?** Download the full package, sign in, preview a voice and ask a question. Skip step 2 if you only need Mandarin and English speech. Steps 5–8 are optional.
+**First time here?** Install the app, sign in, preview a voice and ask a question. Skip step 2 if you only need Mandarin and English speech. Steps 5–8 are optional.
 
-Look under **Assets** for **MayonakaVoice-Windows-x64.zip**. Allow about 1.67 GiB for the download, 2.63 GiB for the extracted files and some temporary space. GitHub’s automatic *Source code* archives omit the ready-to-run app.
+## Download Setup
+
+1. On the [Releases page](https://github.com/tofJykun/MayonakaVoice/releases), download **MayonakaVoice-Setup-x64.zip** under **Assets**. This is the only file to fetch manually for online setup. The *Source code* archives are for developers.
+2. Right-click the ZIP and choose **Extract All**. Open **MayonakaVoice-Setup.exe**, choose a writable parent folder such as `D:\Apps` and click **Install**. Setup creates a new `MayonakaVoice` subfolder. If one exists, choose another location to keep your previous data.
+3. Setup downloads and checks 36 parts (1.67 GiB in total) and extracts them. Allow about 4.5 GiB during installation and 2.63 GiB afterwards. If interrupted, select the same location to reuse verified parts.
+4. Click **Open folder** and run **MayonakaVoice.exe**. You can create a shortcut to this file for future use.
+
+![Choose a parent folder in Windows Setup](images/setup-en.png)
+
+<a id="offline"></a>
+
+### Offline installation and manual downloads
+
+On a connected computer, download Setup and all 36 files from `MayonakaVoice-Windows-x64.zip.001` through `.036` from **the same release**. Extract the setup ZIP and place the intact parts beside **MayonakaVoice-Setup.exe**, keeping the original names. Select **Offline only** and click **Install**. Offline installation needs no connection. Codex requires internet access and an account.
+
+You can also fetch a single missing part, place it beside Setup and retry in online mode. If Setup reports a checksum error, move the named file aside and download that part again. If you already have the original 1.67 GiB full ZIP, you can extract it directly. Keep `AppRuntime` and `Runtime` beside the app.
 
 To read offline, download the [single-file guide](https://github.com/tofJykun/MayonakaVoice/raw/main/docs/MayonakaVoice-QuickStart.html) and open it in a browser. You can switch languages and enlarge screenshots.
 
 <details>
-<summary>Optional · Verify the ZIP</summary>
+<summary>Optional · Verify Setup, a part or the full ZIP</summary>
 
-Open PowerShell in your download folder and run the command below. Compare the result with this SHA-256, ignoring letter case. Download a fresh copy if the values differ.
+This setup program is unsigned. Get it from this repository’s Releases page and keep Windows security protections enabled. In PowerShell, run the following command in your download folder. Compare the result with the matching line in [SHA256SUMS.txt](../distribution/SHA256SUMS.txt) for your version. Substitute a part name to verify an individual download.
+
+```powershell
+Get-FileHash -LiteralPath '.\MayonakaVoice-Setup-x64.zip' -Algorithm SHA256
+```
+
+Setup checks all parts and the complete archive. The command and value below apply only to a manually reconstructed full ZIP.
 
 ```powershell
 Get-FileHash -LiteralPath '.\MayonakaVoice-Windows-x64.zip' -Algorithm SHA256
@@ -27,7 +48,7 @@ Get-FileHash -LiteralPath '.\MayonakaVoice-Windows-x64.zip' -Algorithm SHA256
 
 ## 1. Sign in on this PC
 
-Extract the whole ZIP to a writable folder, then open MayonakaVoice.exe.
+Open the installed **MayonakaVoice.exe**.
 
 1. Keep **AppRuntime** and **Runtime** next to the program. You do not need to install Python. Launch the extracted copy. It uses Windows UI fonts and bundles no fonts.
 2. Open **Setup & sign-in**. Choose **Sign in with ChatGPT** and use your own account in the browser. If Codex is signed in, you can connect directly.
@@ -39,7 +60,7 @@ If you only need the base package, choose **Save and connect** and continue to s
 
 > **Two optional items need attention?**
 >
-> The stock package omits two Laura language files. Recognition and Chinese and English speech are ready. For missing core files, extract the full ZIP again or browse to an existing installation.
+> Two optional Laura files are absent. Recognition and Mandarin and English speech are ready. For missing core files, browse to an existing copy or install in a new folder.
 
 <a id="step-2"></a>
 

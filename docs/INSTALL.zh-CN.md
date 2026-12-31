@@ -2,16 +2,37 @@
 
 [English](INSTALL.md) · [项目首页](../README.md) · [下载 Windows 版](https://github.com/tofJykun/MayonakaVoice/releases)
 
-**第一次使用**　下载并解压完整程序，登录，试听一款声音，再试着说一句话。只用中英朗读时，可以跳过第 2 步。第 5–8 步按需设置。
+**第一次使用**　先安装程序，再登录、试听和说一句话。只用中英朗读时，可以跳过第 2 步。第 5–8 步按需设置。
 
-在发布页的 **Assets** 中选择 **MayonakaVoice-Windows-x64.zip**。下载约 1.67 GiB，完整解压约 2.63 GiB。请另外留出临时空间。GitHub 自动生成的两个 *Source code* 文件不含可直接启动的程序。
+## 下载安装器
+
+1. 在 [Releases](https://github.com/tofJykun/MayonakaVoice/releases) 的 **Assets** 中下载 **MayonakaVoice-Setup-x64.zip**。在线安装只需手动下载这一项。GitHub 的 *Source code* 只提供源码。
+2. 右键选择 **全部解压**，双击解压出的 **MayonakaVoice-Setup.exe**，选择一个你有写入权限的上级目录，例如 `D:\Apps`。点 **开始安装**。安装器会新建 `MayonakaVoice` 子文件夹，已有同名文件夹时会让你另选位置。
+3. 等待下载、校验和解压完成。36 个分卷共约 1.67 GiB。安装期间请预留 4.5 GiB，完成后程序约占 2.63 GiB。如果中断，重新打开安装器并选相同位置，会复用已经校验的分卷。
+4. 点 **打开文件夹**，双击 **MayonakaVoice.exe**。可以给它创建快捷方式，以后直接启动主程序。
+
+![在线安装器示例，选择安装位置](images/setup-zh.png)
+
+<a id="offline"></a>
+
+### 离线安装和手动下载
+
+在联网的电脑上，从**同一个版本**下载安装器和 `MayonakaVoice-Windows-x64.zip.001` 到 `.036` 全部 36 个分卷。解压安装器 ZIP，把分卷原样放在 **MayonakaVoice-Setup.exe** 旁。保持文件名不变，勾选 **仅使用安装器旁的本地分卷**，点 **开始安装**。安装不会联网，使用 Codex 时仍需连接网络并登录。
+
+如果只缺一卷，可单独下载并放在安装器旁，继续用在线模式重试。若安装器指出某个文件校验失败，请移走报错的文件，重新下载该卷。若已持有原版 1.67 GiB 整包，可直接完整解压。请保留 `AppRuntime`、`Runtime` 和主程序的相对位置。
 
 需要离线查看时，下载[单文件安装图解](https://github.com/tofJykun/MayonakaVoice/raw/main/docs/MayonakaVoice-QuickStart.html)，用浏览器打开，可随时切换中英文和放大截图。
 
 <details>
-<summary>可选 · 核对下载的 ZIP</summary>
+<summary>可选 · 核对安装器、分卷和整包</summary>
 
-在下载目录打开 PowerShell，运行下面的命令。输出应与本页的 SHA-256 一致，忽略字母大小写。若不一致，重新下载。
+安装器未使用商业代码签名。请从本仓库的发布页获取，保持 Windows 安全防护开启。打开下载目录中的 PowerShell，运行下面的命令，结果应与同版本的 [SHA256SUMS.txt](../distribution/SHA256SUMS.txt) 中对应行一致。核对某个分卷时，替换文件名即可。
+
+```powershell
+Get-FileHash -LiteralPath '.\MayonakaVoice-Setup-x64.zip' -Algorithm SHA256
+```
+
+安装器会自动核验分卷和整包。下面的命令和值只适用于手动合并后的完整 ZIP。
 
 ```powershell
 Get-FileHash -LiteralPath '.\MayonakaVoice-Windows-x64.zip' -Algorithm SHA256
@@ -27,7 +48,7 @@ Get-FileHash -LiteralPath '.\MayonakaVoice-Windows-x64.zip' -Algorithm SHA256
 
 ## 1. 用自己的账号登录
 
-把整个 ZIP 解压到有写入权限的文件夹，再打开 MayonakaVoice.exe。
+打开安装好的 **MayonakaVoice.exe**。
 
 1. 保留主程序旁的 **AppRuntime** 和 **Runtime** 两个文件夹。无需另装 Python。使用 Windows 界面字体，包内不附带字体。双击解压后的程序，不要直接在压缩包里运行。
 2. 打开 **安装与登录**。点 **用 ChatGPT 登录**，在浏览器使用自己的账号。已登录的 Codex 可以直接连接。
@@ -39,7 +60,7 @@ Get-FileHash -LiteralPath '.\MayonakaVoice-Windows-x64.zip' -Algorithm SHA256
 
 > **第一次看到两项可选组件提示？**
 >
-> 原始包未安装 Laura 的两个语言文件，基础识别和中英朗读已可用。如果缺少的是基础组件，重新完整解压，或点文件夹图标手动指定。
+> 原始包未安装 Laura 的两个语言文件，基础识别和中英朗读已可用。若缺少基础组件，可点文件夹图标手动指定，或在新位置重新安装。
 
 <a id="step-2"></a>
 

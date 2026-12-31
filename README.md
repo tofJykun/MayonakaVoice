@@ -27,8 +27,8 @@ Talk to a Codex session while you work and hear its replies through your headpho
 
 Follow the [step-by-step guide with screenshots](docs/INSTALL.md). It covers sign-in, optional components, voice previews and your first conversation.
 
-1. Open [Releases](https://github.com/tofJykun/MayonakaVoice/releases) and look for **MayonakaVoice-Windows-x64.zip** under **Assets**. GitHub’s automatic *Source code* downloads contain the project files only.
-2. Extract the whole ZIP to a writable folder. Keep `MayonakaVoice.exe`, `AppRuntime` and `Runtime` together. The Windows package includes Codex and takes about 2.63 GiB after extraction.
+1. In [Releases → Assets](https://github.com/tofJykun/MayonakaVoice/releases), download **MayonakaVoice-Setup-x64.zip**. Extract the small ZIP and open **MayonakaVoice-Setup.exe**. The *Source code* downloads are for developers.
+2. Click **Install**. Setup downloads and verifies 36 parts (1.67 GiB total). Allow 4.5 GiB during installation and 2.63 GiB afterwards. Retry in the same folder to reuse completed downloads. For manual downloads, see [offline installation](docs/INSTALL.md#offline).
 3. Launch **MayonakaVoice.exe**. Click **EN** to switch languages. In **Setup & sign-in**, sign in with your own ChatGPT account or connect a signed-in Codex installation.
 4. Choose a chat or start a new one. Click **Start talking** once to keep listening in the background. Press **Esc** to stop. For a single request, hold **F8** while speaking and release it when done.
 
@@ -56,9 +56,9 @@ Try asking *“What changed in this project since the last commit?”* For tasks
 
 第一次安装可以跟着[中文版分步图解](docs/INSTALL.zh-CN.md)操作，从解压登录、安装可选组件，到试听音色和第一次对话，每一步都附有截图。
 
-1. 打开 [Releases 发布页](https://github.com/tofJykun/MayonakaVoice/releases)，在 **Assets** 下下载 **MayonakaVoice-Windows-x64.zip**。GitHub 自动生成的 *Source code* 压缩包只包含项目源码。
-2. 完整解压到有写入权限的文件夹，保留同级的 `MayonakaVoice.exe`、`AppRuntime` 和 `Runtime`。安装包已含 Codex，解压后约占 2.63 GiB。
-3. 双击 **MayonakaVoice.exe**，进入 **安装与登录**。用自己的 ChatGPT 账号登录，或选择已登录的 Codex 客户端。
+1. 打开 [Releases 发布页](https://github.com/tofJykun/MayonakaVoice/releases)，在 **Assets** 下只需先下载 **MayonakaVoice-Setup-x64.zip**。解压后双击 **MayonakaVoice-Setup.exe**。GitHub 自动生成的 *Source code* 压缩包仅含源码。
+2. 点 **开始安装**。安装器会自动下载并校验 36 个分卷，共约 1.67 GiB。安装期间请预留 4.5 GiB，完成后程序约占 2.63 GiB。中断后选相同目录重试，可复用已下载的分卷。也可以[离线安装](docs/INSTALL.zh-CN.md#offline)。
+3. 点 **打开文件夹**，双击 **MayonakaVoice.exe**，进入 **安装与登录**。用自己的 ChatGPT 账号登录，或选择已登录的 Codex 客户端。
 4. 选择已有会话或新建会话。点一次 **开始对话** 即可在后台持续收音，按 **Esc** 停止。只说一次时可以按住 **F8**，说完松开。
 
 可以先问一句「这个项目从上次提交到现在，改了哪些内容？」如果会话能修改文件，建议开启发送前核对，确认转写无误再交给 Codex。
@@ -93,6 +93,10 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 For a local build, point **Setup & sign-in** at the model folders from the extracted Windows package. See the [build guide](docs/BUILD.md) for runtime paths and verification.
 
 自行构建后，在「安装与登录」中指定 Windows 发布包解压出的模型目录。依赖路径和校验方法见[构建说明](docs/BUILD.md)。
+
+The [setup source and packaging guide](distribution/README.md) describe the GitHub download format, checksum verification and offline tests.
+
+[安装器源码和打包说明](distribution/README.md)介绍了分卷方式、校验流程与离线测试。
 
 ## Components / 第三方组件
 

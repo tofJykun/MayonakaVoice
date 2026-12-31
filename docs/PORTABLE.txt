@@ -3,7 +3,7 @@ MayonakaVoice   /   Windows x64
 
 第一次使用
 
-1. 把整个 ZIP 解压到自己能写入的普通文件夹。基础包解压后约占 2.63 GiB。保留 AppRuntime 和 Runtime 两个文件夹，双击 MayonakaVoice.exe。不要只复制 EXE。
+1. 从 https://github.com/tofJykun/MayonakaVoice/releases 下载 MayonakaVoice-Setup-x64.zip，解压后运行 MayonakaVoice-Setup.exe。选择上级目录，点“开始安装”。安装器自动下载并校验 36 个分卷，共约 1.67 GiB，安装时请预留 4.5 GiB。离线安装时把同版本的 .zip.001 至 .zip.036 放在安装器 EXE 旁，勾选本地分卷。安装完成后，点“打开文件夹”，双击 MayonakaVoice.exe。保留 AppRuntime 和 Runtime。已有完整 1.67 GiB ZIP 时也可直接解压。基础包解压后约占 2.63 GiB。
 2. 打开“安装与登录”。新电脑点“用 ChatGPT 登录”，在系统浏览器里用自己的账号完成登录。已登录的 Codex 可直接使用。可选已有的 codex.exe 和新会话工作目录。
 3. 点“完整安装与校验”，保留多语言选项并开始安装。普通电脑不需要显卡组件。有兼容 NVIDIA 驱动的电脑可同时勾选加速，下载与校验完成后点“保存并连接”重启。
 4. 选一个会话或新建会话，检查麦克风和扬声器。点一次“开始对话”可持续监听，按 Esc 停止。只说一次时可按住 F8，松开结束。关闭“主动应答”后请先叫设置中的名字，再说请求。
@@ -42,12 +42,12 @@ MayonakaVoice   /   Windows x64
 • 中文词语容易断开时，在“语气与变声”打开“连贯朗读（实验）”。它默认关闭，只在本机调整中文分段，首音可能稍慢。工作与日常模式都能朗读纯文本。
 • 左侧“会话规则”包含“简短口语”“朗读标注”和“符号转读”。先打开目标会话，新会话先发第一条消息。每次开关立即向当前会话发一条消息，开启附本机指南路径，关闭要求停止。请看回复确认读取成功。普通对话不附加规则。朗读标注开启即可使用该会话的断句与重音提示。使用自动语气并关闭口癖可体验完整提示。其他客户端可能显示原始标记。指南在 Docs 下的 BRIEF-REPLIES.md、VOICE-GUIDE.md、SYMBOL-READING.md，设计与限制见 PROSODY.md。
 • 语音识别、声纹与本地朗读在电脑完成。发给 Codex 的文字会交给所选会话处理。额外的云端音色需要手动启用和自行配置。它们会向所选服务发送朗读文字并可能产生费用。
-• 转交他人请使用原始 ZIP。使用后的 data 文件夹、工作目录和会话记录属于个人信息。不要分发你的免登录环境、密钥或个人音色。
+• 转交他人请分享发布页，或提供安装器和原始分卷。使用后的 data 文件夹、工作目录和会话记录属于个人信息。不要分发你的免登录环境、密钥或个人音色。
 • 如果无法加载，请检查是否完整解压、是否可写、麦克风权限和选定的路径。可在安装页重新校验。语速、识别准确率和响应时间取决于硬件、网络、语言与模型。
 
 English
 
-1. Extract the entire ZIP into a writable folder. The extracted stock package takes about 2.63 GiB. Keep both AppRuntime and Runtime alongside MayonakaVoice.exe. Launch the app and switch to English using the language control.
+1. Get MayonakaVoice-Setup-x64.zip from https://github.com/tofJykun/MayonakaVoice/releases. Extract it, run MayonakaVoice-Setup.exe, select a parent folder and click Install. Setup verifies all 36 parts (1.67 GiB total). Allow 4.5 GiB for installation. For Offline only, place all files from .zip.001 to .zip.036 from the same release beside the setup EXE. Click Open folder, then run MayonakaVoice.exe and switch to English. Keep AppRuntime and Runtime beside it. You can also extract the original full 1.67 GiB ZIP directly. The installed app uses about 2.63 GiB.
 2. Open Setup & sign-in. Use your own ChatGPT account in the browser or connect an already signed-in Codex installation. You can select an existing codex.exe and a workspace for new chats.
 3. Choose Install and verify. Select multilingual speech, plus optional NVIDIA acceleration on a compatible system. Read NOTICE.md before installing. Save and connect to restart.
 4. Choose or create a chat. Click Start talking once to listen continuously, then press Esc to stop. For one request, hold F8, speak and release. With proactive replies off, first address the configured name.
@@ -97,4 +97,4 @@ In an open chat, use Chat rules to choose Brief spoken replies, Speech cues or S
 
 Recognition and local speech run on this computer. Codex receives submitted text. Optional cloud voices require explicit configuration and send speech text to the provider, which may charge for use.
 
-Share only the original ZIP. Keep your data folder, workspace, credentials and personal voices private. If needed, check microphone access, the selected folders and installation integrity in Setup & sign-in. Hardware, network, language and model choice affect latency and accuracy.
+Share the release page or the unmodified setup ZIP and parts. Keep your data folder, workspace, credentials and personal voices private. If needed, check microphone access, the selected folders and installation integrity in Setup & sign-in. Hardware, network, language and model choice affect latency and accuracy.
