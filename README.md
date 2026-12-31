@@ -9,6 +9,12 @@
   <a href="https://github.com/tofJykun/MayonakaVoice/releases"><strong>Windows x64 下载 / Downloads</strong></a>
 </p>
 
+<p align="center">
+  <a href="docs/INSTALL.md"><strong>Illustrated setup guide</strong></a> ·
+  <a href="docs/INSTALL.zh-CN.md"><strong>中文安装图解</strong></a> ·
+  <a href="https://github.com/tofJykun/MayonakaVoice/raw/main/docs/MayonakaVoice-QuickStart.html">Offline HTML / 离线版</a>
+</p>
+
 Talk to a Codex session while you work and hear its replies through your headphones. MayonakaVoice handles speech recognition and the two included voices locally on Windows.
 
 选中一个 Codex 会话，开口交代任务，戴着耳机听回复。晓夜在 Windows 本机完成语音识别和两款自带音色的合成。
@@ -18,6 +24,8 @@ Talk to a Codex session while you work and hear its replies through your headpho
 ![MayonakaVoice on Windows showing an example conversation about pause settings](docs/images/conversation-en.png)
 
 ### Start a conversation
+
+Follow the [step-by-step guide with screenshots](docs/INSTALL.md). It covers sign-in, optional components, voice previews and your first conversation.
 
 1. Open [Releases](https://github.com/tofJykun/MayonakaVoice/releases) and look for **MayonakaVoice-Windows-x64.zip** under **Assets**. GitHub’s automatic *Source code* downloads contain the project files only.
 2. Extract the whole ZIP to a writable folder. Keep `MayonakaVoice.exe`, `AppRuntime` and `Runtime` together. The Windows package includes Codex and takes about 2.63 GiB after extraction.
@@ -45,6 +53,8 @@ Try asking *“What changed in this project since the last commit?”* For tasks
 ![晓夜在 Windows 上的对话示例，展示如何调整换气时的等待时间](docs/images/conversation-zh.png)
 
 ### 开始对话
+
+第一次安装可以跟着[中文版分步图解](docs/INSTALL.zh-CN.md)操作，从解压登录、安装可选组件，到试听音色和第一次对话，每一步都附有截图。
 
 1. 打开 [Releases 发布页](https://github.com/tofJykun/MayonakaVoice/releases)，在 **Assets** 下下载 **MayonakaVoice-Windows-x64.zip**。GitHub 自动生成的 *Source code* 压缩包只包含项目源码。
 2. 完整解压到有写入权限的文件夹，保留同级的 `MayonakaVoice.exe`、`AppRuntime` 和 `Runtime`。安装包已含 Codex，解压后约占 2.63 GiB。
